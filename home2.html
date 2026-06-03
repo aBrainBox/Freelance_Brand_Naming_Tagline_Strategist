@@ -26,7 +26,8 @@
 
     @media (width: 1024px) {
       .hero-split {
-        min-height: 700px; /* Reduced from 100vh for 1024 view */
+        min-height: 700px;
+        /* Reduced from 100vh for 1024 view */
       }
     }
 
@@ -110,7 +111,7 @@
     .brief-brand-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      grid-template-areas: 
+      grid-template-areas:
         "text img"
         "cards img";
       gap: var(--space-8) var(--space-12);
@@ -135,13 +136,14 @@
 
     .brief-brand-image-wrap {
       grid-area: img;
-      height: 640px !important; /* Stretched for desktop as requested */
+      height: 640px !important;
+      /* Stretched for desktop as requested */
     }
 
     @media (max-width: 1023px) {
       .brief-brand-grid {
         grid-template-columns: 1fr;
-        grid-template-areas: 
+        grid-template-areas:
           "text"
           "img"
           "cards";
@@ -252,8 +254,8 @@
       <div class="hero-split-left" style="position: relative; overflow: hidden;">
         <!-- Background atmosphere image -->
         <div style="position: absolute; inset: 0; z-index: 0;">
-          <img src="assets/images/hero2-texture.jpg" alt="" aria-hidden="true"
-            style="width: 100%; height: 100%; object-fit: cover; display: block; opacity: 0.5; filter: grayscale(100%);" />
+          <img src="assets/images/hero2-texture.jpg" alt="" aria-hidden="true" class="hero-texture"
+            style="width: 100%; height: 100%; object-fit: cover; display: block; filter: grayscale(100%);" />
         </div>
         <!-- CRAFT word sits on top -->
         <div class="huge-word" style="position: relative; z-index: 1;">
@@ -262,13 +264,42 @@
         </div>
       </div>
       <div class="hero-split-right">
-        <h1>Namecraft</h1>
-        <p
-          style="text-transform: uppercase; letter-spacing: 2px; font-size: 0.9rem; color: var(--accent-color); font-family: var(--font-body); margin-bottom: 8px;">
-          Freelance Strategist</p>
-        <p>Architecting identity through language. I build robust, memorable nomenclature systems for ambitious startups
-          and global brands.</p>
-        <a href="contact.html" class="btn">Let's Talk</a>
+        <p style="
+    font-family: var(--font-body);
+    font-size: 0.65rem;
+    font-weight: 500;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--accent-color);
+    margin-bottom: 12px;
+  ">Brand Naming Strategist · London</p>
+        <h1>Elias Vance.</h1>
+        <p>I've spent six years naming brands that founders are proud to say out loud. Not a studio. Not a team. Just
+          one specialist, working directly with you — from brief to final name.</p>
+        <div style="display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; margin-bottom: var(--space-6);">
+          <div style="text-align: center;">
+            <div style="font-family: var(--font-display); font-size: 2rem; color: var(--accent-color); line-height: 1;">
+              47+</div>
+            <div
+              style="font-size: 0.65rem; letter-spacing: 2px; text-transform: uppercase; opacity: 0.6; margin-top: 4px;">
+              Brands</div>
+          </div>
+          <div style="text-align: center;">
+            <div style="font-family: var(--font-display); font-size: 2rem; color: var(--accent-color); line-height: 1;">
+              12</div>
+            <div
+              style="font-size: 0.65rem; letter-spacing: 2px; text-transform: uppercase; opacity: 0.6; margin-top: 4px;">
+              Industries</div>
+          </div>
+          <div style="text-align: center;">
+            <div style="font-family: var(--font-display); font-size: 2rem; color: var(--accent-color); line-height: 1;">
+              6 yrs</div>
+            <div
+              style="font-size: 0.65rem; letter-spacing: 2px; text-transform: uppercase; opacity: 0.6; margin-top: 4px;">
+              Independent</div>
+          </div>
+        </div>
+        <a href="contact.html" class="btn">Work With Me</a>
       </div>
     </section>
 
@@ -339,7 +370,7 @@
     <section style="position: relative; width: 100%; min-height: 560px; overflow: hidden; background: var(--bg-color);">
       <img src="assets/images/naming-desk.jpg" alt="" aria-hidden="true"
         style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 1.0; filter: grayscale(100%); display: block;" />
-      <div
+      <div class="naming-desk-overlay"
         style="position: absolute; inset: 0; background: linear-gradient(to right, rgba(var(--bg-color-rgb),0.97) 0%, rgba(var(--bg-color-rgb),0.88) 55%, rgba(var(--bg-color-rgb),0.3) 100%);">
       </div>
 
@@ -382,7 +413,8 @@
               style="font-family: var(--font-display); font-size: clamp(2.2rem, 5vw, 3rem); font-weight: 400; line-height: 1.1; letter-spacing: -1px; margin: 0;">
               From brief<br>to <em>brand.</em></h2>
             <div style="width: 48px; height: 1px; background: var(--accent-color); margin-inline: auto;"></div>
-            <p style="font-size: 1rem; line-height: 1.75; opacity: 0.7; margin-inline: auto; max-width: 420px;">Every engagement starts with a
+            <p style="font-size: 1rem; line-height: 1.75; opacity: 0.7; margin-inline: auto; max-width: 420px;">Every
+              engagement starts with a
               single document — the naming brief. What emerges on the other side is deliberate, defensible, and built to
               last.</p>
           </div>
@@ -475,9 +507,9 @@
               Why names <em>fail.</em></h2>
             <div style="width: 48px; height: 1px; background: var(--accent-color);"></div>
           </div>
-          <p style="font-size: 1.1rem; line-height: 1.75; opacity: 0.7; max-width: 520px; margin: 0;">Most naming projects
-            collapse before they begin. Not from lack of creativity — but from a lack of linguistic discipline. Here are
-            the four patterns I see most often.</p>
+          <p style="font-size: 1.1rem; line-height: 1.75; opacity: 0.7; max-width: 520px; margin: 0;">After six years
+            and 47+ naming projects, I see the same four mistakes destroy good brands before they launch. Not from lack
+            of creativity — but from a lack of linguistic discipline.</p>
         </div>
 
         <!-- Grid -->
@@ -558,7 +590,7 @@
       <div class="container">
         <h2 style="font-size: 3rem; margin-bottom: 24px; font-family: var(--font-display);">Ready to name your vision?
         </h2>
-        <a href="contact.html" class="btn">Start a Project</a>
+        <a href="contact.html" class="btn">Start a Project with me</a>
       </div>
     </section>
   </main>
@@ -568,7 +600,7 @@
     <div class="container footer-grid">
       <div class="footer-col brand-col">
         <img src="assets/images/namecraft-logo.svg" alt="Namecraft" class="logo-img">
-        <p class="tagline">The Linguistics of Identity.</p>
+        <p class="tagline">The Linguistics of Identity.I'll help you name the brand </p>
       </div>
       <div class="footer-col">
         <h3 class="footer-heading">Navigation</h3>
@@ -576,10 +608,6 @@
         <a href="home2.html">Home 2</a>
         <a href="about.html">About</a>
         <a href="work.html">Work</a>
-        <a href="services.html">Services</a>
-        <a href="method.html">Method</a>
-        <a href="blog.html">Blog</a>
-        <a href="contact.html">Contact</a>
       </div>
       <div class="footer-col">
         <h3 class="footer-heading">Services</h3>

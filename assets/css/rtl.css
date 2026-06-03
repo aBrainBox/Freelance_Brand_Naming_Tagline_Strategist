@@ -28,3 +28,8 @@ html[dir="rtl"] .annotation-1 {
 html[dir="rtl"] .annotation-2 {
   inset-inline-end: -10px;
 }
+
+/* Naming Desk Gradient direction override for RTL contrast */
+html[dir="rtl"] .naming-desk-overlay {
+  background: linear-gradient(to left, rgba(var(--bg-color-rgb), 0.97) 0%, rgba(var(--bg-color-rgb), 0.88) 55%, rgba(var(--bg-color-rgb), 0.3) 100%) !important;
+}

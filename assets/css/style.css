@@ -55,7 +55,7 @@ body {
   color: var(--text-color);
   line-height: 1.6;
   font-size: 16px;
-  font-weight: 300;
+  font-weight: 450;
   transition: background-color 0.3s ease, color 0.3s ease;
   overflow-x: hidden;
 }
@@ -605,13 +605,11 @@ button {
   font-size: 0.9rem;
   font-weight: 500;
   color: var(--accent-color);
-  border-block-end: 1px solid var(--accent-color);
   padding-block-end: 2px;
 }
 
 .card-link:hover {
   color: var(--text-color);
-  border-block-end-color: var(--text-color);
 }
 
 /* Methodology */
@@ -664,13 +662,22 @@ button {
 }
 
 .testi-card {
-  padding: var(--space-6);
+  background: var(--card-bg);
   border: 1px solid var(--border-color);
+  padding: var(--space-6);
+  border-radius: var(--radius);
   position: relative;
   text-align: center;
   display: flex;
   flex-direction: column;
   align-items: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.testi-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+  border-color: var(--accent-color);
 }
 
 .testi-quote {
@@ -895,7 +902,8 @@ button {
   }
 }
 
-@media (max-width: 360px), (max-height: 700px) {
+@media (max-width: 360px),
+(max-height: 700px) {
   .mobile-drawer {
     padding: var(--space-4) var(--space-4) var(--space-6);
   }
@@ -1048,4 +1056,37 @@ button {
     height: 40px;
     font-size: 1.2rem;
   }
+}
+
+/* Hero Split Texture Opacity for Contrast */
+.hero-texture {
+  opacity: 0.15;
+  transition: opacity 0.3s ease;
+}
+
+[data-theme="dark"] .hero-texture {
+  opacity: 0.5;
+}
+
+/* Page Hero Typography Consistency */
+.page-hero-title {
+  font-size: clamp(2.2rem, 5vw, 3rem);
+  text-align: center;
+  margin-bottom: var(--space-3);
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.page-hero-subtitle {
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: var(--accent-color);
+  text-align: center;
+  max-width: 680px;
+  margin-inline: auto;
+  margin-bottom: var(--space-8);
+  font-family: var(--font-body);
+  text-transform: none;
+  letter-spacing: normal;
 }

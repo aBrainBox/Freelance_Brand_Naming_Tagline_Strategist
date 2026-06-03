@@ -18,6 +18,14 @@
       align-items: flex-start;
     }
 
+    .service-header {
+      width: 100%;
+      min-height: 230px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
     .service-card h3 {
       font-size: 1.5rem;
       margin-bottom: var(--space-2);
@@ -34,9 +42,10 @@
 
     .service-includes {
       width: 100%;
+      align-self: stretch;
       border-top: 1px solid var(--border-color);
       padding-top: var(--space-4);
-      margin-top: auto;
+      text-align: center;
     }
 
     .service-includes h4 {
@@ -46,12 +55,14 @@
       letter-spacing: 1px;
       color: var(--accent-color);
       margin-bottom: var(--space-2);
+      text-align: center;
     }
 
     .service-includes ul {
-      display: flex;
+      display: inline-flex;
       flex-direction: column;
       gap: var(--space-2);
+      text-align: left;
     }
 
     .service-includes li {
@@ -73,7 +84,8 @@
       text-align: center;
       font-family: var(--font-display);
       font-size: 1.5rem;
-      margin-top: var(--space-6);
+      margin-top: auto;
+      /* Push price and CTA to the bottom of the card */
       padding-top: var(--space-4);
       border-top: 1px dashed var(--border-color);
     }
@@ -129,7 +141,8 @@
       .services-list-grid {
         grid-template-columns: repeat(3, 1fr) !important;
       }
-      .services-list-grid > *:last-child:nth-child(3) {
+
+      .services-list-grid>*:last-child:nth-child(3) {
         grid-column: auto !important;
         width: 100% !important;
       }
@@ -208,14 +221,17 @@
 
   <main>
     <section class="section container" style="padding-top: calc(var(--nav-height) + var(--space-8));">
-      <h1 class="section-title animate-words">Practice Areas</h1>
-      <p class="section-subtitle">Strategic Capabilities</p>
+      <h1 class="page-hero-title animate-words">How I Can Help You</h1>
+      <p class="page-hero-subtitle">Four specialisms. Every project handled personally.</p>
 
       <div class="cards-grid services-list-grid" style="margin-bottom: var(--space-12);">
         <div class="card service-card">
-          <h3>Brand Naming</h3>
-          <p>Architecting new names for companies, products, and sub-brands that cut through market noise and establish
-            immediate authority.</p>
+          <div class="service-header">
+            <h3>Brand Naming</h3>
+            <p>Architecting new names for companies, products, and sub-brands that cut through market noise and
+              establish
+              authority.</p>
+          </div>
           <div class="service-includes">
             <h4>What's Included</h4>
             <ul>
@@ -230,9 +246,11 @@
         </div>
 
         <div class="card service-card">
-          <h3>Tagline Strategy</h3>
-          <p>Developing positioning statements and taglines that encapsulate brand truth in a few perfectly chosen
-            words.</p>
+          <div class="service-header">
+            <h3>Tagline Strategy</h3>
+            <p>Developing positioning statements and taglines that encapsulate brand truth in a few perfectly chosen
+              words.</p>
+          </div>
           <div class="service-includes">
             <h4>What's Included</h4>
             <ul>
@@ -247,9 +265,11 @@
         </div>
 
         <div class="card service-card">
-          <h3>Linguistic Positioning</h3>
-          <p>Building the entire vocabulary architecture for a brand, ensuring consistency across all touchpoints and
-            communications.</p>
+          <div class="service-header">
+            <h3>Linguistic Positioning</h3>
+            <p>Building the entire vocabulary, ensuring consistency across points and
+              communications.</p>
+          </div>
           <div class="service-includes">
             <h4>What's Included</h4>
             <ul>
@@ -340,7 +360,7 @@
     <div class="container footer-grid">
       <div class="footer-col brand-col">
         <img src="assets/images/namecraft-logo.svg" alt="Namecraft" class="logo-img">
-        <p class="tagline">The Linguistics of Identity.</p>
+        <p class="tagline">The Linguistics of Identity.I'll help you name the brand </p>
       </div>
       <div class="footer-col">
         <h3 class="footer-heading">Navigation</h3>
@@ -348,10 +368,6 @@
         <a href="home2.html">Home 2</a>
         <a href="about.html">About</a>
         <a href="work.html">Work</a>
-        <a href="services.html">Services</a>
-        <a href="method.html">Method</a>
-        <a href="blog.html">Blog</a>
-        <a href="contact.html">Contact</a>
       </div>
       <div class="footer-col">
         <h3 class="footer-heading">Services</h3>
