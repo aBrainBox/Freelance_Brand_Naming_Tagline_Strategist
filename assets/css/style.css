@@ -815,7 +815,8 @@ button {
 
   .nav-links,
   .nav-actions #theme-toggle,
-  .nav-actions #rtl-toggle {
+  .nav-actions #rtl-toggle,
+  .nav-actions .nav-cta {
     display: none;
   }
 
@@ -1089,4 +1090,61 @@ button {
   font-family: var(--font-body);
   text-transform: none;
   letter-spacing: normal;
+}
+
+/* Nav & Drawer Contact CTA Button Styling */
+.nav-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 14px;
+  background-color: var(--text-color);
+  color: var(--bg-color);
+  border-radius: var(--radius);
+  font-weight: 500;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  border: 1px solid var(--text-color);
+  margin-inline-start: var(--space-2);
+}
+
+.nav-cta:hover {
+  background-color: transparent;
+  color: var(--text-color);
+}
+
+.nav-cta.active {
+  background-color: var(--accent-color);
+  border-color: var(--accent-color);
+  color: #fff;
+}
+
+.drawer-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 10px 16px;
+  background-color: var(--text-color);
+  color: var(--bg-color);
+  border-radius: var(--radius);
+  font-weight: 500;
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  border: 1px solid var(--text-color);
+  text-align: center;
+  margin-top: var(--space-4);
+}
+
+.drawer-cta:hover {
+  background-color: transparent;
+  color: var(--text-color);
+}
+
+.drawer-cta.active {
+  background-color: var(--accent-color);
+  border-color: var(--accent-color);
+  color: #fff;
 }
